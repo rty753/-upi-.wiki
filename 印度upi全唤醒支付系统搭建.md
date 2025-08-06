@@ -26,6 +26,6 @@ Kubernetes集群服务为系统安全稳定保驾护航；纯协议全自动回�
 
 ![塔塔全球支付系统](https://d.dkkpayo.com/o/r/GQXUf87itjKvLbxDtc9KE5?thumbnail=1)
 
-![业务](https://d.dkkpayo.com/o/r/MCpQWTFaYKKrVFwJAtr92a?thumbnail=1)
+![业务](https://d.dkkpayo.com/o/r/dUcaxvemEVHsnRZruESM9d?thumbnail=1)
 
-![联系](https://d.dkkpayo.com/o/r/Rve5zERzJyqQRhuNMzoEWq?thumbnail=1)
+![联系](https://d.dkkpayo.com/o/r/RX5hquqWSq8StQSMFwPPdh?thumbnail=1)
